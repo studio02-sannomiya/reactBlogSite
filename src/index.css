@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+
+body {
+    font-family: "Lexend", sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: bottom;
+}
+
+button {
+    appearance: none;
+    -webkit-appearance: none;
+    border: none;
+    color: #333;
+}
+
+span {
+    color: #333;
+}
+
+fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+legend {
+    text-align: left;
+    font-weight: 600;
+    margin-block-end: 0.5rem;
+}
+
+select {
+    border: 1px solid black;
+    padding: 4px;
+    border-radius: 2px;
+    appearance: none;
+    color: #333;
+}
+
+textarea {
+    border: 1px solid black;
+    border-radius: 2px;
+    width: 100%;
+}
